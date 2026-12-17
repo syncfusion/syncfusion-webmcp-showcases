@@ -1,0 +1,35 @@
+{
+  "name": "syncfusion-webmcp-it-incident-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IT Incident Desk: Syncfusion React controls driven by AI agents over browser WebMCP and MCP.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "vite build && node server/server.mjs",
+    "build": "vite build",
+    "watch": "vite build --watch",
+    "serve": "node server/server.mjs"
+  },
+  "dependencies": {
+    "@syncfusion/ej2-base": "^36.1.28",
+    "@syncfusion/ej2-data": "^36.1.28",
+    "@syncfusion/ej2-fluent2-theme": "^36.1.28",
+    "@syncfusion/ej2-react-charts": "^36.1.28",
+    "@syncfusion/ej2-react-gantt": "^36.1.28",
+    "@syncfusion/ej2-react-grids": "^36.1.28",
+    "@syncfusion/ej2-react-interactive-chat": "^36.1.28",
+    "@syncfusion/ej2-react-kanban": "^36.1.28",
+    "@syncfusion/ej2-react-popups": "^36.1.28",
+    "@syncfusion/ej2-react-schedule": "^36.1.28",
+    "@syncfusion/ej2-react-webmcp": "^36.1.28",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  }
+}
